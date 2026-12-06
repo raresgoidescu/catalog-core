@@ -1,0 +1,83 @@
+{
+ "attempts": [
+  {
+   "attempt": "first",
+   "build": "FAIL",
+   "build_s": 57.6,
+   "env_error": false,
+   "fetch_error": false,
+   "reason": "unikraft/lib/ukpal/include/uk/pal/ectx.h:63:12: error: conflicting declaration of \u2018void uk_pal_ectx_sanitize(uk_pal_ectx*)\u2019 with \u2018C\u2019 linkage",
+   "run": "BLOCKED",
+   "run_s": 0.1,
+   "source": "",
+   "total_s": 57.8,
+   "variant": "qemu.x86_64"
+  },
+  {
+   "attempt": "first",
+   "build": "FAIL",
+   "build_s": 52.3,
+   "env_error": false,
+   "fetch_error": false,
+   "reason": "unikraft/lib/ukpal/include/uk/pal/ectx.h:63:12: error: conflicting declaration of \u2018void uk_pal_ectx_sanitize(uk_pal_ectx*)\u2019 with \u2018C\u2019 linkage",
+   "run": "BLOCKED",
+   "run_s": 0.1,
+   "source": "",
+   "total_s": 52.4,
+   "variant": "qemu.arm64"
+  },
+  {
+   "attempt": "first",
+   "build": "FAIL",
+   "build_s": 48.8,
+   "env_error": false,
+   "fetch_error": false,
+   "reason": "unikraft/lib/ukpal/include/uk/pal/ectx.h:63:12: error: conflicting declaration of \u2018void uk_pal_ectx_sanitize(uk_pal_ectx*)\u2019 with \u2018C\u2019 linkage",
+   "run": "BLOCKED",
+   "run_s": 0.1,
+   "source": "",
+   "total_s": 48.9,
+   "variant": "fc.x86_64"
+  },
+  {
+   "attempt": "first",
+   "build": "FAIL",
+   "build_s": 66.7,
+   "env_error": false,
+   "fetch_error": false,
+   "reason": "unikraft/lib/ukpal/include/uk/pal/ectx.h:63:12: error: conflicting declaration of \u2018void uk_pal_ectx_sanitize(uk_pal_ectx*)\u2019 with \u2018C\u2019 linkage",
+   "run": null,
+   "run_s": null,
+   "source": "",
+   "total_s": 66.7,
+   "variant": "fc.arm64"
+  },
+  {
+   "attempt": "first",
+   "build": "FAIL",
+   "build_s": 52.1,
+   "env_error": false,
+   "fetch_error": false,
+   "reason": "unikraft/plat/xen/pal/include/uk/plat/pal/except.h:10:10: fatal error: uk/plat/xen/except.h: No such file or directory",
+   "run": null,
+   "run_s": null,
+   "source": "",
+   "total_s": 52.1,
+   "variant": "xen.x86_64"
+  },
+  {
+   "attempt": "first",
+   "build": "FAIL",
+   "build_s": 48.2,
+   "env_error": false,
+   "fetch_error": false,
+   "reason": "make[2]: *** No rule to make target 'repos/unikraft/plat/common/arm/fp_arm64.c', needed by 'cpp-hello/workdir/build/libxenplat/fp_arm64.o'.  Stop.",
+   "run": null,
+   "run_s": null,
+   "source": "",
+   "total_s": 48.2,
+   "variant": "xen.arm64"
+  }
+ ],
+ "run_url": "https://github.com/raresgoidescu/catalog-core/actions/runs/47641900746"
+}
