@@ -81,7 +81,7 @@
   "nginx gcc fc.arm64": "PASS",
   "nginx gcc fc.x86_64": "PASS",
   "nginx gcc qemu.arm64": "PASS",
-  "nginx gcc qemu.x86_64": "FAIL",
+  "nginx gcc qemu.x86_64": "PASS",
   "nginx gcc xen.arm64": "PASS",
   "nginx gcc xen.x86_64": "PASS",
   "python3-hello clang fc.arm64": "FAIL",
@@ -95,7 +95,7 @@
   "python3-hello gcc qemu.arm64": "PASS",
   "python3-hello gcc qemu.x86_64": "PASS",
   "python3-hello gcc xen.arm64": "PASS",
-  "python3-hello gcc xen.x86_64": "PASS",
+  "python3-hello gcc xen.x86_64": "FAIL",
   "redis clang fc.arm64": "FAIL",
   "redis clang fc.x86_64": "PASS",
   "redis clang qemu.arm64": "FAIL",
@@ -116,11 +116,11 @@
   "sqlite clang xen.x86_64": "PASS",
   "sqlite gcc fc.arm64": "PASS",
   "sqlite gcc fc.x86_64": "PASS",
-  "sqlite gcc qemu.arm64": "FAIL",
+  "sqlite gcc qemu.arm64": "PASS",
   "sqlite gcc qemu.x86_64": "PASS",
   "sqlite gcc xen.arm64": "PASS",
   "sqlite gcc xen.x86_64": "PASS"
  },
  "error": "",
- "run_url": "https://github.com/raresgoidescu/catalog-core/actions/runs/48051857128"
+ "run_url": "https://github.com/raresgoidescu/catalog-core/actions/runs/48300800027"
 }
