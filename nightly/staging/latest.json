@@ -95,7 +95,7 @@
   "python3-hello gcc qemu.arm64": "PASS",
   "python3-hello gcc qemu.x86_64": "PASS",
   "python3-hello gcc xen.arm64": "PASS",
-  "python3-hello gcc xen.x86_64": "FAIL",
+  "python3-hello gcc xen.x86_64": "PASS",
   "redis clang fc.arm64": "FAIL",
   "redis clang fc.x86_64": "PASS",
   "redis clang qemu.arm64": "FAIL",
@@ -122,5 +122,5 @@
   "sqlite gcc xen.x86_64": "PASS"
  },
  "error": "",
- "run_url": "https://github.com/raresgoidescu/catalog-core/actions/runs/48300800027"
+ "run_url": "https://github.com/raresgoidescu/catalog-core/actions/runs/48575523186"
 }
