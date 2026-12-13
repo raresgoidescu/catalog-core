@@ -85,7 +85,7 @@
   "nginx gcc xen.arm64": "FAIL",
   "nginx gcc xen.x86_64": "PASS",
   "python3-hello clang fc.arm64": "FAIL",
-  "python3-hello clang fc.x86_64": "PASS",
+  "python3-hello clang fc.x86_64": "FAIL",
   "python3-hello clang qemu.arm64": "FAIL",
   "python3-hello clang qemu.x86_64": "PASS",
   "python3-hello clang xen.arm64": "FAIL",
@@ -122,5 +122,5 @@
   "sqlite gcc xen.x86_64": "PASS"
  },
  "error": "",
- "run_url": "https://github.com/raresgoidescu/catalog-core/actions/runs/47641900746"
+ "run_url": "https://github.com/raresgoidescu/catalog-core/actions/runs/49136460986"
 }
