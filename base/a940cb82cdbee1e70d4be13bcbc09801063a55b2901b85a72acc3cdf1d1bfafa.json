@@ -3,53 +3,53 @@
   {
    "attempt": "first",
    "build": "PASS",
-   "build_s": 101.8,
+   "build_s": 80.9,
    "env_error": false,
    "fetch_error": false,
    "reason": "",
    "run": "PASS",
    "run_s": 0.3,
    "source": "",
-   "total_s": 102.1,
+   "total_s": 81.2,
    "variant": "qemu.x86_64"
   },
   {
    "attempt": "first",
    "build": "FAIL",
-   "build_s": 56.8,
+   "build_s": 188.7,
    "env_error": false,
    "fetch_error": false,
    "reason": "unikraft/plat/native/pal/arch/arm64/include/uk/plat/pal/arch/except.h:44:62: error: invalid conversion from \u2018int\u2019 to \u2018uk_plat_native_arm64_except_id\u2019 [-fpermissive]",
    "run": "BLOCKED",
    "run_s": 0.1,
    "source": "",
-   "total_s": 56.9,
+   "total_s": 188.8,
    "variant": "qemu.arm64"
   },
   {
    "attempt": "first",
    "build": "PASS",
-   "build_s": 86.6,
+   "build_s": 134.1,
    "env_error": false,
    "fetch_error": false,
    "reason": "",
    "run": "PASS",
    "run_s": 0.2,
    "source": "",
-   "total_s": 86.8,
+   "total_s": 134.4,
    "variant": "fc.x86_64"
   },
   {
    "attempt": "first",
    "build": "FAIL",
-   "build_s": 52.9,
+   "build_s": 38.9,
    "env_error": false,
    "fetch_error": false,
    "reason": "unikraft/plat/native/pal/arch/arm64/include/uk/plat/pal/arch/except.h:44:62: error: invalid conversion from \u2018int\u2019 to \u2018uk_plat_native_arm64_except_id\u2019 [-fpermissive]",
    "run": null,
    "run_s": null,
    "source": "",
-   "total_s": 52.9,
+   "total_s": 38.9,
    "variant": "fc.arm64"
   },
   {
@@ -68,16 +68,16 @@
   {
    "attempt": "first",
    "build": "FAIL",
-   "build_s": 189.0,
+   "build_s": 52.8,
    "env_error": false,
    "fetch_error": false,
    "reason": "unikraft/plat/xen/arch/arm64/include/uk/plat/xen/arch/except.h:57:62: error: invalid conversion from \u2018int\u2019 to \u2018uk_plat_native_arm64_except_id\u2019 [-fpermissive]",
    "run": null,
    "run_s": null,
    "source": "",
-   "total_s": 189.0,
+   "total_s": 52.8,
    "variant": "xen.arm64"
   }
  ],
- "run_url": "https://github.com/raresgoidescu/catalog-core/actions/runs/49634114735"
+ "run_url": "https://github.com/raresgoidescu/catalog-core/actions/runs/49792426902"
 }
