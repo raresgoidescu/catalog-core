@@ -1,0 +1,83 @@
+{
+ "attempts": [
+  {
+   "attempt": "first",
+   "build": "FAIL",
+   "build_s": 139.5,
+   "env_error": false,
+   "fetch_error": false,
+   "reason": "tar (child): Error is not recoverable: exiting now",
+   "run": "BLOCKED",
+   "run_s": 13.1,
+   "source": "",
+   "total_s": 152.6,
+   "variant": "qemu.x86_64"
+  },
+  {
+   "attempt": "first",
+   "build": "FAIL",
+   "build_s": 138.4,
+   "env_error": false,
+   "fetch_error": false,
+   "reason": "tar (child): Error is not recoverable: exiting now",
+   "run": "BLOCKED",
+   "run_s": 13.1,
+   "source": "",
+   "total_s": 151.5,
+   "variant": "qemu.arm64"
+  },
+  {
+   "attempt": "first",
+   "build": "FAIL",
+   "build_s": 138.4,
+   "env_error": false,
+   "fetch_error": false,
+   "reason": "tar (child): Error is not recoverable: exiting now",
+   "run": "BLOCKED",
+   "run_s": 13.1,
+   "source": "",
+   "total_s": 151.5,
+   "variant": "fc.x86_64"
+  },
+  {
+   "attempt": "first",
+   "build": "FAIL",
+   "build_s": 35.9,
+   "env_error": false,
+   "fetch_error": false,
+   "reason": "unikraft/plat/native/pal/arch/arm64/include/uk/plat/pal/arch/except.h:44:62: error: invalid conversion from \u2018int\u2019 to \u2018uk_plat_native_arm64_except_id\u2019 [-fpermissive]",
+   "run": null,
+   "run_s": null,
+   "source": "",
+   "total_s": 35.9,
+   "variant": "fc.arm64"
+  },
+  {
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 88.4,
+   "env_error": false,
+   "fetch_error": false,
+   "reason": "",
+   "run": null,
+   "run_s": null,
+   "source": "",
+   "total_s": 88.4,
+   "variant": "xen.x86_64"
+  },
+  {
+   "attempt": "first",
+   "build": "FAIL",
+   "build_s": 54.6,
+   "env_error": false,
+   "fetch_error": false,
+   "reason": "unikraft/plat/xen/arch/arm64/include/uk/plat/xen/arch/except.h:57:62: error: invalid conversion from \u2018int\u2019 to \u2018uk_plat_native_arm64_except_id\u2019 [-fpermissive]",
+   "run": null,
+   "run_s": null,
+   "source": "",
+   "total_s": 54.6,
+   "variant": "xen.arm64"
+  }
+ ],
+ "run_url": "https://github.com/raresgoidescu/catalog-core/actions/runs/49995786365"
+}
