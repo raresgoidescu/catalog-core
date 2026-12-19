@@ -3,28 +3,41 @@
   {
    "attempt": "first",
    "build": "PASS",
-   "build_s": 15.1,
+   "build_s": 13.9,
    "env_error": false,
    "fetch_error": false,
    "reason": "",
    "run": "PASS",
    "run_s": 0.4,
    "source": "",
-   "total_s": 15.6,
+   "total_s": 14.3,
    "variant": "qemu.x86_64"
   },
   {
    "attempt": "first",
    "build": "PASS",
-   "build_s": 14.3,
+   "build_s": 13.5,
    "env_error": false,
    "fetch_error": false,
    "reason": "",
    "run": "PASS",
    "run_s": 0.2,
    "source": "",
-   "total_s": 14.5,
+   "total_s": 13.7,
    "variant": "qemu.arm64"
+  },
+  {
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 13.0,
+   "env_error": false,
+   "fetch_error": false,
+   "reason": "",
+   "run": "PASS",
+   "run_s": 0.2,
+   "source": "",
+   "total_s": 13.3,
+   "variant": "fc.x86_64"
   },
   {
    "attempt": "first",
@@ -33,51 +46,38 @@
    "env_error": false,
    "fetch_error": false,
    "reason": "",
-   "run": "PASS",
-   "run_s": 0.2,
-   "source": "",
-   "total_s": 13.8,
-   "variant": "fc.x86_64"
-  },
-  {
-   "attempt": "first",
-   "build": "PASS",
-   "build_s": 13.8,
-   "env_error": false,
-   "fetch_error": false,
-   "reason": "",
    "run": null,
    "run_s": null,
    "source": "",
-   "total_s": 13.8,
+   "total_s": 13.4,
    "variant": "fc.arm64"
   },
   {
    "attempt": "first",
    "build": "PASS",
-   "build_s": 12.6,
+   "build_s": 12.3,
    "env_error": false,
    "fetch_error": false,
    "reason": "",
    "run": null,
    "run_s": null,
    "source": "",
-   "total_s": 12.6,
+   "total_s": 12.3,
    "variant": "xen.x86_64"
   },
   {
    "attempt": "first",
    "build": "PASS",
-   "build_s": 14.1,
+   "build_s": 13.7,
    "env_error": false,
    "fetch_error": false,
    "reason": "",
    "run": null,
    "run_s": null,
    "source": "",
-   "total_s": 14.1,
+   "total_s": 13.7,
    "variant": "xen.arm64"
   }
  ],
- "run_url": "https://github.com/raresgoidescu/catalog-core/actions/runs/49792426902"
+ "run_url": "https://github.com/raresgoidescu/catalog-core/actions/runs/50451469686"
 }
