@@ -3,54 +3,28 @@
   {
    "attempt": "first",
    "build": "PASS",
-   "build_s": 13.1,
+   "build_s": 12.3,
    "env_error": false,
    "fetch_error": false,
    "reason": "",
    "run": "PASS",
    "run_s": 0.3,
    "source": "",
-   "total_s": 13.4,
+   "total_s": 12.6,
    "variant": "qemu.x86_64"
   },
   {
    "attempt": "first",
    "build": "PASS",
-   "build_s": 5.6,
+   "build_s": 5.3,
    "env_error": false,
    "fetch_error": false,
    "reason": "",
    "run": "PASS",
    "run_s": 0.1,
    "source": "",
-   "total_s": 5.7,
+   "total_s": 5.5,
    "variant": "qemu.arm64"
-  },
-  {
-   "attempt": "first",
-   "build": "PASS",
-   "build_s": 4.7,
-   "env_error": false,
-   "fetch_error": false,
-   "reason": "",
-   "run": "PASS",
-   "run_s": 0.2,
-   "source": "",
-   "total_s": 5.0,
-   "variant": "fc.x86_64"
-  },
-  {
-   "attempt": "first",
-   "build": "PASS",
-   "build_s": 5.7,
-   "env_error": false,
-   "fetch_error": false,
-   "reason": "",
-   "run": null,
-   "run_s": null,
-   "source": "",
-   "total_s": 5.7,
-   "variant": "fc.arm64"
   },
   {
    "attempt": "first",
@@ -59,25 +33,51 @@
    "env_error": false,
    "fetch_error": false,
    "reason": "",
-   "run": null,
-   "run_s": null,
+   "run": "PASS",
+   "run_s": 0.2,
    "source": "",
-   "total_s": 4.5,
-   "variant": "xen.x86_64"
+   "total_s": 4.8,
+   "variant": "fc.x86_64"
   },
   {
    "attempt": "first",
    "build": "PASS",
-   "build_s": 5.7,
+   "build_s": 5.3,
    "env_error": false,
    "fetch_error": false,
    "reason": "",
    "run": null,
    "run_s": null,
    "source": "",
-   "total_s": 5.7,
+   "total_s": 5.3,
+   "variant": "fc.arm64"
+  },
+  {
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 4.2,
+   "env_error": false,
+   "fetch_error": false,
+   "reason": "",
+   "run": null,
+   "run_s": null,
+   "source": "",
+   "total_s": 4.2,
+   "variant": "xen.x86_64"
+  },
+  {
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 5.5,
+   "env_error": false,
+   "fetch_error": false,
+   "reason": "",
+   "run": null,
+   "run_s": null,
+   "source": "",
+   "total_s": 5.5,
    "variant": "xen.arm64"
   }
  ],
- "run_url": "https://github.com/raresgoidescu/catalog-core/actions/runs/49995786365"
+ "run_url": "https://github.com/raresgoidescu/catalog-core/actions/runs/50746783206"
 }
