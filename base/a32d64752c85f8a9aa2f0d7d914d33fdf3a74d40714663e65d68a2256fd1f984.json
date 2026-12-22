@@ -3,28 +3,41 @@
   {
    "attempt": "first",
    "build": "PASS",
-   "build_s": 84.4,
+   "build_s": 96.0,
+   "env_error": false,
+   "fetch_error": false,
+   "reason": "",
+   "run": "PASS",
+   "run_s": 3.2,
+   "source": "",
+   "total_s": 99.3,
+   "variant": "qemu.x86_64"
+  },
+  {
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 87.0,
    "env_error": false,
    "fetch_error": false,
    "reason": "",
    "run": "PASS",
    "run_s": 3.1,
    "source": "",
-   "total_s": 87.6,
-   "variant": "qemu.x86_64"
+   "total_s": 90.2,
+   "variant": "qemu.arm64"
   },
   {
    "attempt": "first",
    "build": "FAIL",
-   "build_s": 272.8,
+   "build_s": 276.0,
    "env_error": false,
    "fetch_error": false,
    "reason": "tar (child): Error is not recoverable: exiting now",
    "run": "BLOCKED",
    "run_s": 13.1,
    "source": "",
-   "total_s": 286.0,
-   "variant": "qemu.arm64"
+   "total_s": 289.1,
+   "variant": "fc.x86_64"
   },
   {
    "attempt": "first",
@@ -33,51 +46,38 @@
    "env_error": false,
    "fetch_error": false,
    "reason": "tar (child): Error is not recoverable: exiting now",
-   "run": "BLOCKED",
-   "run_s": 13.1,
+   "run": null,
+   "run_s": null,
    "source": "",
-   "total_s": 286.7,
-   "variant": "fc.x86_64"
+   "total_s": 273.6,
+   "variant": "fc.arm64"
   },
   {
    "attempt": "first",
    "build": "PASS",
-   "build_s": 91.6,
+   "build_s": 250.6,
    "env_error": false,
    "fetch_error": false,
    "reason": "",
    "run": null,
    "run_s": null,
    "source": "",
-   "total_s": 91.6,
-   "variant": "fc.arm64"
+   "total_s": 250.6,
+   "variant": "xen.x86_64"
   },
   {
    "attempt": "first",
    "build": "FAIL",
-   "build_s": 276.2,
+   "build_s": 273.7,
    "env_error": false,
    "fetch_error": false,
    "reason": "tar (child): Error is not recoverable: exiting now",
    "run": null,
    "run_s": null,
    "source": "",
-   "total_s": 276.2,
-   "variant": "xen.x86_64"
-  },
-  {
-   "attempt": "first",
-   "build": "PASS",
-   "build_s": 219.2,
-   "env_error": false,
-   "fetch_error": false,
-   "reason": "",
-   "run": null,
-   "run_s": null,
-   "source": "",
-   "total_s": 219.2,
+   "total_s": 273.7,
    "variant": "xen.arm64"
   }
  ],
- "run_url": "https://github.com/raresgoidescu/catalog-core/actions/runs/50746783206"
+ "run_url": "https://github.com/raresgoidescu/catalog-core/actions/runs/50998876327"
 }

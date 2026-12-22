@@ -3,14 +3,14 @@
   {
    "attempt": "first",
    "build": "PASS",
-   "build_s": 18.8,
+   "build_s": 14.8,
    "env_error": false,
    "fetch_error": false,
    "reason": "",
    "run": "PASS",
-   "run_s": 5.2,
+   "run_s": 5.1,
    "source": "",
-   "total_s": 24.0,
+   "total_s": 20.0,
    "variant": "qemu.x86_64"
   },
   {
@@ -27,5 +27,5 @@
    "variant": "fc.x86_64"
   }
  ],
- "run_url": "https://github.com/raresgoidescu/catalog-core/actions/runs/50238555595"
+ "run_url": "https://github.com/raresgoidescu/catalog-core/actions/runs/50998876327"
 }

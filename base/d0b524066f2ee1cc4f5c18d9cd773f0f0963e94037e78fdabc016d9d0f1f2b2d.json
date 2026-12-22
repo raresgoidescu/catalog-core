@@ -2,28 +2,28 @@
  "attempts": [
   {
    "attempt": "first",
-   "build": "PASS",
-   "build_s": 96.0,
-   "env_error": false,
-   "fetch_error": false,
-   "reason": "",
-   "run": "PASS",
-   "run_s": 3.1,
-   "source": "",
-   "total_s": 99.2,
-   "variant": "qemu.x86_64"
-  },
-  {
-   "attempt": "first",
    "build": "FAIL",
-   "build_s": 142.2,
+   "build_s": 139.4,
    "env_error": false,
    "fetch_error": false,
    "reason": "tar (child): Error is not recoverable: exiting now",
    "run": "BLOCKED",
    "run_s": 13.1,
    "source": "",
-   "total_s": 155.4,
+   "total_s": 152.6,
+   "variant": "qemu.x86_64"
+  },
+  {
+   "attempt": "first",
+   "build": "FAIL",
+   "build_s": 138.4,
+   "env_error": false,
+   "fetch_error": false,
+   "reason": "tar (child): Error is not recoverable: exiting now",
+   "run": "BLOCKED",
+   "run_s": 13.1,
+   "source": "",
+   "total_s": 151.5,
    "variant": "qemu.arm64"
   },
   {
@@ -42,42 +42,42 @@
   {
    "attempt": "first",
    "build": "FAIL",
-   "build_s": 40.4,
+   "build_s": 68.7,
    "env_error": false,
    "fetch_error": false,
    "reason": "unikraft/plat/native/pal/arch/arm64/include/uk/plat/pal/arch/except.h:44:62: error: invalid conversion from \u2018int\u2019 to \u2018uk_plat_native_arm64_except_id\u2019 [-fpermissive]",
    "run": null,
    "run_s": null,
    "source": "",
-   "total_s": 40.4,
+   "total_s": 68.7,
    "variant": "fc.arm64"
   },
   {
    "attempt": "first",
    "build": "PASS",
-   "build_s": 97.4,
+   "build_s": 122.1,
    "env_error": false,
    "fetch_error": false,
    "reason": "",
    "run": null,
    "run_s": null,
    "source": "",
-   "total_s": 97.4,
+   "total_s": 122.1,
    "variant": "xen.x86_64"
   },
   {
    "attempt": "first",
    "build": "FAIL",
-   "build_s": 139.8,
+   "build_s": 30.1,
    "env_error": false,
    "fetch_error": false,
-   "reason": "tar (child): Error is not recoverable: exiting now",
+   "reason": "unikraft/plat/xen/arch/arm64/include/uk/plat/xen/arch/except.h:57:62: error: invalid conversion from \u2018int\u2019 to \u2018uk_plat_native_arm64_except_id\u2019 [-fpermissive]",
    "run": null,
    "run_s": null,
    "source": "",
-   "total_s": 139.8,
+   "total_s": 30.1,
    "variant": "xen.arm64"
   }
  ],
- "run_url": "https://github.com/raresgoidescu/catalog-core/actions/runs/50746783206"
+ "run_url": "https://github.com/raresgoidescu/catalog-core/actions/runs/50998876327"
 }

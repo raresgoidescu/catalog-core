@@ -3,67 +3,41 @@
   {
    "attempt": "first",
    "build": "PASS",
-   "build_s": 12.3,
+   "build_s": 14.0,
    "env_error": false,
    "fetch_error": false,
    "reason": "",
    "run": "PASS",
    "run_s": 0.3,
    "source": "",
-   "total_s": 12.6,
+   "total_s": 14.3,
    "variant": "qemu.x86_64"
   },
   {
    "attempt": "first",
    "build": "PASS",
-   "build_s": 5.3,
+   "build_s": 5.4,
    "env_error": false,
    "fetch_error": false,
    "reason": "",
    "run": "PASS",
    "run_s": 0.1,
    "source": "",
-   "total_s": 5.5,
+   "total_s": 5.6,
    "variant": "qemu.arm64"
   },
   {
    "attempt": "first",
    "build": "PASS",
-   "build_s": 4.5,
+   "build_s": 4.6,
    "env_error": false,
    "fetch_error": false,
    "reason": "",
    "run": "PASS",
    "run_s": 0.2,
    "source": "",
-   "total_s": 4.8,
+   "total_s": 4.9,
    "variant": "fc.x86_64"
-  },
-  {
-   "attempt": "first",
-   "build": "PASS",
-   "build_s": 5.3,
-   "env_error": false,
-   "fetch_error": false,
-   "reason": "",
-   "run": null,
-   "run_s": null,
-   "source": "",
-   "total_s": 5.3,
-   "variant": "fc.arm64"
-  },
-  {
-   "attempt": "first",
-   "build": "PASS",
-   "build_s": 4.2,
-   "env_error": false,
-   "fetch_error": false,
-   "reason": "",
-   "run": null,
-   "run_s": null,
-   "source": "",
-   "total_s": 4.2,
-   "variant": "xen.x86_64"
   },
   {
    "attempt": "first",
@@ -76,8 +50,34 @@
    "run_s": null,
    "source": "",
    "total_s": 5.5,
+   "variant": "fc.arm64"
+  },
+  {
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 4.3,
+   "env_error": false,
+   "fetch_error": false,
+   "reason": "",
+   "run": null,
+   "run_s": null,
+   "source": "",
+   "total_s": 4.3,
+   "variant": "xen.x86_64"
+  },
+  {
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 5.6,
+   "env_error": false,
+   "fetch_error": false,
+   "reason": "",
+   "run": null,
+   "run_s": null,
+   "source": "",
+   "total_s": 5.6,
    "variant": "xen.arm64"
   }
  ],
- "run_url": "https://github.com/raresgoidescu/catalog-core/actions/runs/50746783206"
+ "run_url": "https://github.com/raresgoidescu/catalog-core/actions/runs/50998876327"
 }
