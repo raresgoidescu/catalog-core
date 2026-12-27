@@ -3,27 +3,27 @@
   {
    "attempt": "first",
    "build": "PASS",
-   "build_s": 11.3,
+   "build_s": 10.9,
    "env_error": false,
    "fetch_error": false,
    "reason": "",
    "run": "PASS",
    "run_s": 0.3,
    "source": "",
-   "total_s": 11.7,
+   "total_s": 11.3,
    "variant": "qemu.x86_64"
   },
   {
    "attempt": "first",
    "build": "PASS",
-   "build_s": 10.9,
+   "build_s": 10.7,
    "env_error": false,
    "fetch_error": false,
    "reason": "",
    "run": "PASS",
-   "run_s": 0.1,
+   "run_s": 0.2,
    "source": "",
-   "total_s": 11.1,
+   "total_s": 10.9,
    "variant": "qemu.arm64"
   },
   {
@@ -55,29 +55,29 @@
   {
    "attempt": "first",
    "build": "PASS",
-   "build_s": 9.7,
+   "build_s": 9.8,
    "env_error": false,
    "fetch_error": false,
    "reason": "",
    "run": null,
    "run_s": null,
    "source": "",
-   "total_s": 9.7,
+   "total_s": 9.8,
    "variant": "xen.x86_64"
   },
   {
    "attempt": "first",
    "build": "FAIL",
-   "build_s": 6.9,
+   "build_s": 7.0,
    "env_error": false,
    "fetch_error": false,
    "reason": "unikraft/plat/xen/include/uk/plat/xen/tlb.h:25:50: error: expected ')'",
    "run": null,
    "run_s": null,
    "source": "",
-   "total_s": 6.9,
+   "total_s": 7.1,
    "variant": "xen.arm64"
   }
  ],
- "run_url": "https://github.com/raresgoidescu/catalog-core/actions/runs/50603998895"
+ "run_url": "https://github.com/raresgoidescu/catalog-core/actions/runs/52089115131"
 }
