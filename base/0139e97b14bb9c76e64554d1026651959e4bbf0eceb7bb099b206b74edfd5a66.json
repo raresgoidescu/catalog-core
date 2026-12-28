@@ -3,14 +3,14 @@
   {
    "attempt": "first",
    "build": "PASS",
-   "build_s": 12.5,
+   "build_s": 13.7,
    "env_error": false,
    "fetch_error": false,
    "reason": "",
    "run": "PASS",
    "run_s": 0.4,
    "source": "",
-   "total_s": 13.0,
+   "total_s": 14.2,
    "variant": "qemu.x86_64"
   },
   {
@@ -29,40 +29,40 @@
   {
    "attempt": "first",
    "build": "PASS",
-   "build_s": 11.6,
+   "build_s": 11.7,
    "env_error": false,
    "fetch_error": false,
    "reason": "",
    "run": "PASS",
    "run_s": 0.2,
    "source": "",
-   "total_s": 11.9,
+   "total_s": 12.0,
    "variant": "fc.x86_64"
   },
   {
    "attempt": "first",
    "build": "PASS",
-   "build_s": 14.3,
+   "build_s": 14.5,
    "env_error": false,
    "fetch_error": false,
    "reason": "",
    "run": null,
    "run_s": null,
    "source": "",
-   "total_s": 14.3,
+   "total_s": 14.5,
    "variant": "fc.arm64"
   },
   {
    "attempt": "first",
    "build": "PASS",
-   "build_s": 11.6,
+   "build_s": 11.7,
    "env_error": false,
    "fetch_error": false,
    "reason": "",
    "run": null,
    "run_s": null,
    "source": "",
-   "total_s": 11.6,
+   "total_s": 11.7,
    "variant": "xen.x86_64"
   },
   {
@@ -79,5 +79,5 @@
    "variant": "xen.arm64"
   }
  ],
- "run_url": "https://github.com/raresgoidescu/catalog-core/actions/runs/52071362497"
+ "run_url": "https://github.com/raresgoidescu/catalog-core/actions/runs/52250422021"
 }
