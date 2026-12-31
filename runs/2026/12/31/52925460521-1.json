@@ -1,0 +1,2291 @@
+{
+ "channel": "staging",
+ "conclusion": "failure",
+ "event": "schedule",
+ "lock": {
+  "apps/elfloader": {
+   "base_sha": null,
+   "parts": [],
+   "pr": null,
+   "repo": "unikraft/app-elfloader",
+   "sha": "0cd7a2b2c4d5ece85647c0c9903b50426e849420",
+   "source": "staging"
+  },
+  "libs/compiler-rt": {
+   "base_sha": null,
+   "parts": [],
+   "pr": null,
+   "repo": "unikraft/lib-compiler-rt",
+   "sha": "1d5873e0f0b1a2963ff7c698546c8aa6d09fb828",
+   "source": "staging"
+  },
+  "libs/libcxx": {
+   "base_sha": null,
+   "parts": [],
+   "pr": null,
+   "repo": "unikraft/lib-libcxx",
+   "sha": "b69c34a49df52d0f088689cf215d5cdb99c31456",
+   "source": "staging"
+  },
+  "libs/libcxxabi": {
+   "base_sha": null,
+   "parts": [],
+   "pr": null,
+   "repo": "unikraft/lib-libcxxabi",
+   "sha": "cf721d3611dc1675edf824d221c525a8e7b60f98",
+   "source": "staging"
+  },
+  "libs/libelf": {
+   "base_sha": null,
+   "parts": [],
+   "pr": null,
+   "repo": "unikraft/lib-libelf",
+   "sha": "c03d4ceb22a2b9e9799238f9c277a14284d313ad",
+   "source": "staging"
+  },
+  "libs/libunwind": {
+   "base_sha": null,
+   "parts": [],
+   "pr": null,
+   "repo": "unikraft/lib-libunwind",
+   "sha": "b812d5b6aed6fd193ced889a46be1cf2760b3c6f",
+   "source": "staging"
+  },
+  "libs/lwip": {
+   "base_sha": null,
+   "parts": [],
+   "pr": null,
+   "repo": "unikraft/lib-lwip",
+   "sha": "b63f1f76fdf5c8c68838a560dbd75c8286c1b25c",
+   "source": "staging"
+  },
+  "libs/musl": {
+   "base_sha": null,
+   "parts": [],
+   "pr": null,
+   "repo": "unikraft/lib-musl",
+   "sha": "710ecdb3efd4f198ef7790cdb2f750dab266ed1d",
+   "source": "staging"
+  },
+  "libs/nginx": {
+   "base_sha": null,
+   "parts": [],
+   "pr": null,
+   "repo": "unikraft/lib-nginx",
+   "sha": "a66abdf29c966df7c7bf1c835bfea4c1f3747a18",
+   "source": "staging"
+  },
+  "libs/python3": {
+   "base_sha": null,
+   "parts": [],
+   "pr": null,
+   "repo": "unikraft/lib-python3",
+   "sha": "5f3386725ae5ccec3721d4395d554144633dbf5d",
+   "source": "staging"
+  },
+  "libs/redis": {
+   "base_sha": null,
+   "parts": [],
+   "pr": null,
+   "repo": "unikraft/lib-redis",
+   "sha": "bcd4e5e11d542b6b23cb03457bfa7532497baf5c",
+   "source": "staging"
+  },
+  "libs/sqlite": {
+   "base_sha": null,
+   "parts": [],
+   "pr": null,
+   "repo": "unikraft/lib-sqlite",
+   "sha": "d4938484857bf136e4e138b7f3377680d107bad0",
+   "source": "staging"
+  },
+  "unikraft": {
+   "base_sha": null,
+   "parts": [],
+   "pr": null,
+   "repo": "unikraft/unikraft",
+   "sha": "e5997419a9663a9595edf4aa57d721f37308fc8c",
+   "source": "staging"
+  }
+ },
+ "plan_hash": "fd064e058a0a5e1c0bcd20d233c6a3ea93ed9958652fb056cd86bf1b8f8b7fec",
+ "prs": [],
+ "root": null,
+ "run_url": "https://github.com/raresgoidescu/catalog-core/actions/runs/52925460521",
+ "time": "2026-12-31T07:55:28+00:00",
+ "timings": [
+  {
+   "app": "bincompat-c-hello",
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 16.1,
+   "compiler": "clang",
+   "run": "PASS",
+   "run_s": 0.3,
+   "total_s": 16.5,
+   "variant": "qemu.x86_64"
+  },
+  {
+   "app": "bincompat-c-hello",
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 15.5,
+   "compiler": "clang",
+   "run": "PASS",
+   "run_s": 0.2,
+   "total_s": 15.7,
+   "variant": "fc.x86_64"
+  },
+  {
+   "app": "bincompat-c-hello",
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 15.8,
+   "compiler": "gcc",
+   "run": "PASS",
+   "run_s": 0.3,
+   "total_s": 16.3,
+   "variant": "qemu.x86_64"
+  },
+  {
+   "app": "bincompat-c-hello",
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 16.0,
+   "compiler": "gcc",
+   "run": "PASS",
+   "run_s": 0.2,
+   "total_s": 16.3,
+   "variant": "fc.x86_64"
+  },
+  {
+   "app": "c-fs",
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 16.2,
+   "compiler": "clang",
+   "run": "PASS",
+   "run_s": 0.3,
+   "total_s": 16.6,
+   "variant": "qemu.x86_64"
+  },
+  {
+   "app": "c-fs",
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 8.6,
+   "compiler": "clang",
+   "run": "PASS",
+   "run_s": 0.1,
+   "total_s": 8.8,
+   "variant": "qemu.arm64"
+  },
+  {
+   "app": "c-fs",
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 8.4,
+   "compiler": "clang",
+   "run": "PASS",
+   "run_s": 0.2,
+   "total_s": 8.7,
+   "variant": "fc.x86_64"
+  },
+  {
+   "app": "c-fs",
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 8.7,
+   "compiler": "clang",
+   "run": null,
+   "run_s": null,
+   "total_s": 8.7,
+   "variant": "fc.arm64"
+  },
+  {
+   "app": "c-fs",
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 7.8,
+   "compiler": "clang",
+   "run": null,
+   "run_s": null,
+   "total_s": 7.8,
+   "variant": "xen.x86_64"
+  },
+  {
+   "app": "c-fs",
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 8.6,
+   "compiler": "clang",
+   "run": null,
+   "run_s": null,
+   "total_s": 8.6,
+   "variant": "xen.arm64"
+  },
+  {
+   "app": "c-fs",
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 11.7,
+   "compiler": "gcc",
+   "run": "PASS",
+   "run_s": 0.3,
+   "total_s": 12.1,
+   "variant": "qemu.x86_64"
+  },
+  {
+   "app": "c-fs",
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 12.2,
+   "compiler": "gcc",
+   "run": "PASS",
+   "run_s": 0.1,
+   "total_s": 12.4,
+   "variant": "qemu.arm64"
+  },
+  {
+   "app": "c-fs",
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 10.3,
+   "compiler": "gcc",
+   "run": "PASS",
+   "run_s": 0.2,
+   "total_s": 10.6,
+   "variant": "fc.x86_64"
+  },
+  {
+   "app": "c-fs",
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 12.2,
+   "compiler": "gcc",
+   "run": null,
+   "run_s": null,
+   "total_s": 12.2,
+   "variant": "fc.arm64"
+  },
+  {
+   "app": "c-fs",
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 10.0,
+   "compiler": "gcc",
+   "run": null,
+   "run_s": null,
+   "total_s": 10.0,
+   "variant": "xen.x86_64"
+  },
+  {
+   "app": "c-fs",
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 12.6,
+   "compiler": "gcc",
+   "run": null,
+   "run_s": null,
+   "total_s": 12.6,
+   "variant": "xen.arm64"
+  },
+  {
+   "app": "c-hello",
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 9.4,
+   "compiler": "clang",
+   "run": "PASS",
+   "run_s": 0.3,
+   "total_s": 9.8,
+   "variant": "qemu.x86_64"
+  },
+  {
+   "app": "c-hello",
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 8.0,
+   "compiler": "clang",
+   "run": "PASS",
+   "run_s": 0.1,
+   "total_s": 8.2,
+   "variant": "qemu.arm64"
+  },
+  {
+   "app": "c-hello",
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 7.5,
+   "compiler": "clang",
+   "run": "PASS",
+   "run_s": 0.2,
+   "total_s": 7.8,
+   "variant": "fc.x86_64"
+  },
+  {
+   "app": "c-hello",
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 7.8,
+   "compiler": "clang",
+   "run": null,
+   "run_s": null,
+   "total_s": 7.8,
+   "variant": "fc.arm64"
+  },
+  {
+   "app": "c-hello",
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 6.6,
+   "compiler": "clang",
+   "run": null,
+   "run_s": null,
+   "total_s": 6.6,
+   "variant": "xen.x86_64"
+  },
+  {
+   "app": "c-hello",
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 7.7,
+   "compiler": "clang",
+   "run": null,
+   "run_s": null,
+   "total_s": 7.7,
+   "variant": "xen.arm64"
+  },
+  {
+   "app": "c-hello",
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 12.0,
+   "compiler": "gcc",
+   "run": "PASS",
+   "run_s": 0.3,
+   "total_s": 12.4,
+   "variant": "qemu.x86_64"
+  },
+  {
+   "app": "c-hello",
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 5.4,
+   "compiler": "gcc",
+   "run": "PASS",
+   "run_s": 0.1,
+   "total_s": 5.6,
+   "variant": "qemu.arm64"
+  },
+  {
+   "app": "c-hello",
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 4.6,
+   "compiler": "gcc",
+   "run": "PASS",
+   "run_s": 0.2,
+   "total_s": 4.8,
+   "variant": "fc.x86_64"
+  },
+  {
+   "app": "c-hello",
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 5.5,
+   "compiler": "gcc",
+   "run": null,
+   "run_s": null,
+   "total_s": 5.5,
+   "variant": "fc.arm64"
+  },
+  {
+   "app": "c-hello",
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 4.3,
+   "compiler": "gcc",
+   "run": null,
+   "run_s": null,
+   "total_s": 4.3,
+   "variant": "xen.x86_64"
+  },
+  {
+   "app": "c-hello",
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 5.6,
+   "compiler": "gcc",
+   "run": null,
+   "run_s": null,
+   "total_s": 5.6,
+   "variant": "xen.arm64"
+  },
+  {
+   "app": "c-http",
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 11.4,
+   "compiler": "clang",
+   "run": "PASS",
+   "run_s": 3.1,
+   "total_s": 14.6,
+   "variant": "qemu.x86_64"
+  },
+  {
+   "app": "c-http",
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 10.5,
+   "compiler": "clang",
+   "run": "PASS",
+   "run_s": 3.1,
+   "total_s": 13.6,
+   "variant": "qemu.arm64"
+  },
+  {
+   "app": "c-http",
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 9.5,
+   "compiler": "clang",
+   "run": "PASS",
+   "run_s": 3.1,
+   "total_s": 12.7,
+   "variant": "fc.x86_64"
+  },
+  {
+   "app": "c-http",
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 9.9,
+   "compiler": "clang",
+   "run": null,
+   "run_s": null,
+   "total_s": 9.9,
+   "variant": "fc.arm64"
+  },
+  {
+   "app": "c-http",
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 9.2,
+   "compiler": "clang",
+   "run": null,
+   "run_s": null,
+   "total_s": 9.2,
+   "variant": "xen.x86_64"
+  },
+  {
+   "app": "c-http",
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 10.1,
+   "compiler": "clang",
+   "run": null,
+   "run_s": null,
+   "total_s": 10.1,
+   "variant": "xen.arm64"
+  },
+  {
+   "app": "c-http",
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 12.0,
+   "compiler": "gcc",
+   "run": "PASS",
+   "run_s": 3.1,
+   "total_s": 15.2,
+   "variant": "qemu.x86_64"
+  },
+  {
+   "app": "c-http",
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 13.1,
+   "compiler": "gcc",
+   "run": "PASS",
+   "run_s": 3.1,
+   "total_s": 16.3,
+   "variant": "qemu.arm64"
+  },
+  {
+   "app": "c-http",
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 10.8,
+   "compiler": "gcc",
+   "run": "PASS",
+   "run_s": 3.1,
+   "total_s": 14.0,
+   "variant": "fc.x86_64"
+  },
+  {
+   "app": "c-http",
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 12.9,
+   "compiler": "gcc",
+   "run": null,
+   "run_s": null,
+   "total_s": 12.9,
+   "variant": "fc.arm64"
+  },
+  {
+   "app": "c-http",
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 10.8,
+   "compiler": "gcc",
+   "run": null,
+   "run_s": null,
+   "total_s": 10.8,
+   "variant": "xen.x86_64"
+  },
+  {
+   "app": "c-http",
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 13.5,
+   "compiler": "gcc",
+   "run": null,
+   "run_s": null,
+   "total_s": 13.5,
+   "variant": "xen.arm64"
+  },
+  {
+   "app": "cpp-hello",
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 55.0,
+   "compiler": "clang",
+   "run": "PASS",
+   "run_s": 0.3,
+   "total_s": 55.4,
+   "variant": "qemu.x86_64"
+  },
+  {
+   "app": "cpp-hello",
+   "attempt": "first",
+   "build": "FAIL",
+   "build_s": 16.2,
+   "compiler": "clang",
+   "run": "BLOCKED",
+   "run_s": 0.1,
+   "total_s": 16.3,
+   "variant": "qemu.arm64"
+  },
+  {
+   "app": "cpp-hello",
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 46.2,
+   "compiler": "clang",
+   "run": "PASS",
+   "run_s": 0.2,
+   "total_s": 46.5,
+   "variant": "fc.x86_64"
+  },
+  {
+   "app": "cpp-hello",
+   "attempt": "first",
+   "build": "FAIL",
+   "build_s": 16.1,
+   "compiler": "clang",
+   "run": null,
+   "run_s": null,
+   "total_s": 16.1,
+   "variant": "fc.arm64"
+  },
+  {
+   "app": "cpp-hello",
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 47.3,
+   "compiler": "clang",
+   "run": null,
+   "run_s": null,
+   "total_s": 47.3,
+   "variant": "xen.x86_64"
+  },
+  {
+   "app": "cpp-hello",
+   "attempt": "first",
+   "build": "FAIL",
+   "build_s": 16.4,
+   "compiler": "clang",
+   "run": null,
+   "run_s": null,
+   "total_s": 16.4,
+   "variant": "xen.arm64"
+  },
+  {
+   "app": "cpp-hello",
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 88.5,
+   "compiler": "gcc",
+   "run": "PASS",
+   "run_s": 0.3,
+   "total_s": 88.9,
+   "variant": "qemu.x86_64"
+  },
+  {
+   "app": "cpp-hello",
+   "attempt": "first",
+   "build": "FAIL",
+   "build_s": 29.7,
+   "compiler": "gcc",
+   "run": "BLOCKED",
+   "run_s": 0.1,
+   "total_s": 29.9,
+   "variant": "qemu.arm64"
+  },
+  {
+   "app": "cpp-hello",
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 88.1,
+   "compiler": "gcc",
+   "run": "PASS",
+   "run_s": 0.2,
+   "total_s": 88.4,
+   "variant": "fc.x86_64"
+  },
+  {
+   "app": "cpp-hello",
+   "attempt": "first",
+   "build": "FAIL",
+   "build_s": 29.2,
+   "compiler": "gcc",
+   "run": null,
+   "run_s": null,
+   "total_s": 29.2,
+   "variant": "fc.arm64"
+  },
+  {
+   "app": "cpp-hello",
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 89.5,
+   "compiler": "gcc",
+   "run": null,
+   "run_s": null,
+   "total_s": 89.5,
+   "variant": "xen.x86_64"
+  },
+  {
+   "app": "cpp-hello",
+   "attempt": "first",
+   "build": "FAIL",
+   "build_s": 30.3,
+   "compiler": "gcc",
+   "run": null,
+   "run_s": null,
+   "total_s": 30.3,
+   "variant": "xen.arm64"
+  },
+  {
+   "app": "cpp-http",
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 55.3,
+   "compiler": "clang",
+   "run": "PASS",
+   "run_s": 3.1,
+   "total_s": 58.4,
+   "variant": "qemu.x86_64"
+  },
+  {
+   "app": "cpp-http",
+   "attempt": "first",
+   "build": "FAIL",
+   "build_s": 12.4,
+   "compiler": "clang",
+   "run": "BLOCKED",
+   "run_s": 13.1,
+   "total_s": 25.5,
+   "variant": "qemu.arm64"
+  },
+  {
+   "app": "cpp-http",
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 45.1,
+   "compiler": "clang",
+   "run": "PASS",
+   "run_s": 3.1,
+   "total_s": 48.2,
+   "variant": "fc.x86_64"
+  },
+  {
+   "app": "cpp-http",
+   "attempt": "first",
+   "build": "FAIL",
+   "build_s": 12.5,
+   "compiler": "clang",
+   "run": null,
+   "run_s": null,
+   "total_s": 12.5,
+   "variant": "fc.arm64"
+  },
+  {
+   "app": "cpp-http",
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 47.2,
+   "compiler": "clang",
+   "run": null,
+   "run_s": null,
+   "total_s": 47.2,
+   "variant": "xen.x86_64"
+  },
+  {
+   "app": "cpp-http",
+   "attempt": "first",
+   "build": "FAIL",
+   "build_s": 13.0,
+   "compiler": "clang",
+   "run": null,
+   "run_s": null,
+   "total_s": 13.0,
+   "variant": "xen.arm64"
+  },
+  {
+   "app": "cpp-http",
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 59.4,
+   "compiler": "gcc",
+   "run": "PASS",
+   "run_s": 3.1,
+   "total_s": 62.5,
+   "variant": "qemu.x86_64"
+  },
+  {
+   "app": "cpp-http",
+   "attempt": "first",
+   "build": "FAIL",
+   "build_s": 15.9,
+   "compiler": "gcc",
+   "run": "BLOCKED",
+   "run_s": 13.1,
+   "total_s": 29.0,
+   "variant": "qemu.arm64"
+  },
+  {
+   "app": "cpp-http",
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 53.9,
+   "compiler": "gcc",
+   "run": "PASS",
+   "run_s": 3.1,
+   "total_s": 57.0,
+   "variant": "fc.x86_64"
+  },
+  {
+   "app": "cpp-http",
+   "attempt": "first",
+   "build": "FAIL",
+   "build_s": 14.9,
+   "compiler": "gcc",
+   "run": null,
+   "run_s": null,
+   "total_s": 14.9,
+   "variant": "fc.arm64"
+  },
+  {
+   "app": "cpp-http",
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 55.8,
+   "compiler": "gcc",
+   "run": null,
+   "run_s": null,
+   "total_s": 55.8,
+   "variant": "xen.x86_64"
+  },
+  {
+   "app": "cpp-http",
+   "attempt": "first",
+   "build": "FAIL",
+   "build_s": 15.2,
+   "compiler": "gcc",
+   "run": null,
+   "run_s": null,
+   "total_s": 15.2,
+   "variant": "xen.arm64"
+  },
+  {
+   "app": "elfloader-basic",
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 14.1,
+   "compiler": "clang",
+   "run": "PASS",
+   "run_s": 5.1,
+   "total_s": 19.3,
+   "variant": "qemu.x86_64"
+  },
+  {
+   "app": "elfloader-basic",
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 12.7,
+   "compiler": "clang",
+   "run": "PASS",
+   "run_s": 5.1,
+   "total_s": 17.9,
+   "variant": "fc.x86_64"
+  },
+  {
+   "app": "elfloader-basic",
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 14.3,
+   "compiler": "gcc",
+   "run": "PASS",
+   "run_s": 5.1,
+   "total_s": 19.5,
+   "variant": "qemu.x86_64"
+  },
+  {
+   "app": "elfloader-basic",
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 12.8,
+   "compiler": "gcc",
+   "run": "PASS",
+   "run_s": 5.1,
+   "total_s": 18.0,
+   "variant": "fc.x86_64"
+  },
+  {
+   "app": "elfloader-net",
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 17.8,
+   "compiler": "clang",
+   "run": "PASS",
+   "run_s": 3.1,
+   "total_s": 21.0,
+   "variant": "qemu.x86_64"
+  },
+  {
+   "app": "elfloader-net",
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 15.9,
+   "compiler": "clang",
+   "run": "PASS",
+   "run_s": 3.1,
+   "total_s": 19.1,
+   "variant": "fc.x86_64"
+  },
+  {
+   "app": "elfloader-net",
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 23.4,
+   "compiler": "gcc",
+   "run": "PASS",
+   "run_s": 3.1,
+   "total_s": 26.6,
+   "variant": "qemu.x86_64"
+  },
+  {
+   "app": "elfloader-net",
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 17.9,
+   "compiler": "gcc",
+   "run": "PASS",
+   "run_s": 3.1,
+   "total_s": 21.1,
+   "variant": "fc.x86_64"
+  },
+  {
+   "app": "nginx",
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 70.1,
+   "compiler": "clang",
+   "run": "PASS",
+   "run_s": 3.1,
+   "total_s": 73.3,
+   "variant": "qemu.x86_64"
+  },
+  {
+   "app": "nginx",
+   "attempt": "first",
+   "build": "FAIL",
+   "build_s": 62.0,
+   "compiler": "clang",
+   "run": "BLOCKED",
+   "run_s": 13.1,
+   "total_s": 75.1,
+   "variant": "qemu.arm64"
+  },
+  {
+   "app": "nginx",
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 63.7,
+   "compiler": "clang",
+   "run": "PASS",
+   "run_s": 3.1,
+   "total_s": 66.8,
+   "variant": "fc.x86_64"
+  },
+  {
+   "app": "nginx",
+   "attempt": "first",
+   "build": "FAIL",
+   "build_s": 61.6,
+   "compiler": "clang",
+   "run": null,
+   "run_s": null,
+   "total_s": 61.6,
+   "variant": "fc.arm64"
+  },
+  {
+   "app": "nginx",
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 64.4,
+   "compiler": "clang",
+   "run": null,
+   "run_s": null,
+   "total_s": 64.4,
+   "variant": "xen.x86_64"
+  },
+  {
+   "app": "nginx",
+   "attempt": "first",
+   "build": "FAIL",
+   "build_s": 64.2,
+   "compiler": "clang",
+   "run": null,
+   "run_s": null,
+   "total_s": 64.2,
+   "variant": "xen.arm64"
+  },
+  {
+   "app": "nginx",
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 69.5,
+   "compiler": "gcc",
+   "run": "PASS",
+   "run_s": 3.1,
+   "total_s": 72.7,
+   "variant": "qemu.x86_64"
+  },
+  {
+   "app": "nginx",
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 82.0,
+   "compiler": "gcc",
+   "run": "PASS",
+   "run_s": 3.1,
+   "total_s": 85.2,
+   "variant": "qemu.arm64"
+  },
+  {
+   "app": "nginx",
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 70.7,
+   "compiler": "gcc",
+   "run": "PASS",
+   "run_s": 3.1,
+   "total_s": 73.8,
+   "variant": "fc.x86_64"
+  },
+  {
+   "app": "nginx",
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 80.7,
+   "compiler": "gcc",
+   "run": null,
+   "run_s": null,
+   "total_s": 80.7,
+   "variant": "fc.arm64"
+  },
+  {
+   "app": "nginx",
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 75.0,
+   "compiler": "gcc",
+   "run": null,
+   "run_s": null,
+   "total_s": 75.0,
+   "variant": "xen.x86_64"
+  },
+  {
+   "app": "nginx",
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 83.2,
+   "compiler": "gcc",
+   "run": null,
+   "run_s": null,
+   "total_s": 83.2,
+   "variant": "xen.arm64"
+  },
+  {
+   "app": "python3-hello",
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 82.9,
+   "compiler": "clang",
+   "run": "PASS",
+   "run_s": 30.1,
+   "total_s": 113.0,
+   "variant": "qemu.x86_64"
+  },
+  {
+   "app": "python3-hello",
+   "attempt": "first",
+   "build": "FAIL",
+   "build_s": 78.3,
+   "compiler": "clang",
+   "run": "BLOCKED",
+   "run_s": 0.1,
+   "total_s": 78.5,
+   "variant": "qemu.arm64"
+  },
+  {
+   "app": "python3-hello",
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 79.8,
+   "compiler": "clang",
+   "run": "PASS",
+   "run_s": 2.5,
+   "total_s": 82.3,
+   "variant": "fc.x86_64"
+  },
+  {
+   "app": "python3-hello",
+   "attempt": "first",
+   "build": "FAIL",
+   "build_s": 78.3,
+   "compiler": "clang",
+   "run": null,
+   "run_s": null,
+   "total_s": 78.3,
+   "variant": "fc.arm64"
+  },
+  {
+   "app": "python3-hello",
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 81.6,
+   "compiler": "clang",
+   "run": null,
+   "run_s": null,
+   "total_s": 81.6,
+   "variant": "xen.x86_64"
+  },
+  {
+   "app": "python3-hello",
+   "attempt": "first",
+   "build": "FAIL",
+   "build_s": 80.5,
+   "compiler": "clang",
+   "run": null,
+   "run_s": null,
+   "total_s": 80.5,
+   "variant": "xen.arm64"
+  },
+  {
+   "app": "python3-hello",
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 81.6,
+   "compiler": "gcc",
+   "run": "PASS",
+   "run_s": 30.1,
+   "total_s": 111.7,
+   "variant": "qemu.x86_64"
+  },
+  {
+   "app": "python3-hello",
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 91.6,
+   "compiler": "gcc",
+   "run": "PASS",
+   "run_s": 30.1,
+   "total_s": 121.8,
+   "variant": "qemu.arm64"
+  },
+  {
+   "app": "python3-hello",
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 75.9,
+   "compiler": "gcc",
+   "run": "PASS",
+   "run_s": 2.9,
+   "total_s": 78.9,
+   "variant": "fc.x86_64"
+  },
+  {
+   "app": "python3-hello",
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 89.9,
+   "compiler": "gcc",
+   "run": null,
+   "run_s": null,
+   "total_s": 89.9,
+   "variant": "fc.arm64"
+  },
+  {
+   "app": "python3-hello",
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 78.4,
+   "compiler": "gcc",
+   "run": null,
+   "run_s": null,
+   "total_s": 78.4,
+   "variant": "xen.x86_64"
+  },
+  {
+   "app": "python3-hello",
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 92.6,
+   "compiler": "gcc",
+   "run": null,
+   "run_s": null,
+   "total_s": 92.6,
+   "variant": "xen.arm64"
+  },
+  {
+   "app": "redis",
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 52.1,
+   "compiler": "clang",
+   "run": "PASS",
+   "run_s": 3.1,
+   "total_s": 55.3,
+   "variant": "qemu.x86_64"
+  },
+  {
+   "app": "redis",
+   "attempt": "first",
+   "build": "FAIL",
+   "build_s": 43.3,
+   "compiler": "clang",
+   "run": "BLOCKED",
+   "run_s": 13.1,
+   "total_s": 56.4,
+   "variant": "qemu.arm64"
+  },
+  {
+   "app": "redis",
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 44.5,
+   "compiler": "clang",
+   "run": "PASS",
+   "run_s": 3.1,
+   "total_s": 47.6,
+   "variant": "fc.x86_64"
+  },
+  {
+   "app": "redis",
+   "attempt": "first",
+   "build": "FAIL",
+   "build_s": 43.6,
+   "compiler": "clang",
+   "run": null,
+   "run_s": null,
+   "total_s": 43.6,
+   "variant": "fc.arm64"
+  },
+  {
+   "app": "redis",
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 45.2,
+   "compiler": "clang",
+   "run": null,
+   "run_s": null,
+   "total_s": 45.2,
+   "variant": "xen.x86_64"
+  },
+  {
+   "app": "redis",
+   "attempt": "first",
+   "build": "FAIL",
+   "build_s": 44.6,
+   "compiler": "clang",
+   "run": null,
+   "run_s": null,
+   "total_s": 44.6,
+   "variant": "xen.arm64"
+  },
+  {
+   "app": "redis",
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 66.8,
+   "compiler": "gcc",
+   "run": "PASS",
+   "run_s": 3.1,
+   "total_s": 70.0,
+   "variant": "qemu.x86_64"
+  },
+  {
+   "app": "redis",
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 67.7,
+   "compiler": "gcc",
+   "run": "PASS",
+   "run_s": 3.1,
+   "total_s": 70.9,
+   "variant": "qemu.arm64"
+  },
+  {
+   "app": "redis",
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 57.5,
+   "compiler": "gcc",
+   "run": "PASS",
+   "run_s": 3.1,
+   "total_s": 60.7,
+   "variant": "fc.x86_64"
+  },
+  {
+   "app": "redis",
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 67.4,
+   "compiler": "gcc",
+   "run": null,
+   "run_s": null,
+   "total_s": 67.4,
+   "variant": "fc.arm64"
+  },
+  {
+   "app": "redis",
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 59.0,
+   "compiler": "gcc",
+   "run": null,
+   "run_s": null,
+   "total_s": 59.0,
+   "variant": "xen.x86_64"
+  },
+  {
+   "app": "redis",
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 69.0,
+   "compiler": "gcc",
+   "run": null,
+   "run_s": null,
+   "total_s": 69.0,
+   "variant": "xen.arm64"
+  },
+  {
+   "app": "sqlite",
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 81.0,
+   "compiler": "clang",
+   "run": "PASS",
+   "run_s": 0.4,
+   "total_s": 81.6,
+   "variant": "qemu.x86_64"
+  },
+  {
+   "app": "sqlite",
+   "attempt": "first",
+   "build": "FAIL",
+   "build_s": 79.2,
+   "compiler": "clang",
+   "run": "BLOCKED",
+   "run_s": 0.1,
+   "total_s": 79.3,
+   "variant": "qemu.arm64"
+  },
+  {
+   "app": "sqlite",
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 80.9,
+   "compiler": "clang",
+   "run": "PASS",
+   "run_s": 0.3,
+   "total_s": 81.3,
+   "variant": "fc.x86_64"
+  },
+  {
+   "app": "sqlite",
+   "attempt": "first",
+   "build": "FAIL",
+   "build_s": 78.7,
+   "compiler": "clang",
+   "run": null,
+   "run_s": null,
+   "total_s": 78.7,
+   "variant": "fc.arm64"
+  },
+  {
+   "app": "sqlite",
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 82.8,
+   "compiler": "clang",
+   "run": null,
+   "run_s": null,
+   "total_s": 82.8,
+   "variant": "xen.x86_64"
+  },
+  {
+   "app": "sqlite",
+   "attempt": "first",
+   "build": "FAIL",
+   "build_s": 82.6,
+   "compiler": "clang",
+   "run": null,
+   "run_s": null,
+   "total_s": 82.6,
+   "variant": "xen.arm64"
+  },
+  {
+   "app": "sqlite",
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 111.6,
+   "compiler": "gcc",
+   "run": "PASS",
+   "run_s": 0.4,
+   "total_s": 112.1,
+   "variant": "qemu.x86_64"
+  },
+  {
+   "app": "sqlite",
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 122.1,
+   "compiler": "gcc",
+   "run": "PASS",
+   "run_s": 0.2,
+   "total_s": 122.4,
+   "variant": "qemu.arm64"
+  },
+  {
+   "app": "sqlite",
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 106.0,
+   "compiler": "gcc",
+   "run": "PASS",
+   "run_s": 0.3,
+   "total_s": 106.4,
+   "variant": "fc.x86_64"
+  },
+  {
+   "app": "sqlite",
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 122.0,
+   "compiler": "gcc",
+   "run": null,
+   "run_s": null,
+   "total_s": 122.0,
+   "variant": "fc.arm64"
+  },
+  {
+   "app": "sqlite",
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 108.6,
+   "compiler": "gcc",
+   "run": null,
+   "run_s": null,
+   "total_s": 108.6,
+   "variant": "xen.x86_64"
+  },
+  {
+   "app": "sqlite",
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 124.8,
+   "compiler": "gcc",
+   "run": null,
+   "run_s": null,
+   "total_s": 124.8,
+   "variant": "xen.arm64"
+  }
+ ],
+ "title": "24 failures, 96 of 120 passed",
+ "tools": {
+  "aarch64-gcc": "aarch64-linux-gnu-gcc (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0",
+  "clang": "Ubuntu clang version 18.1.3 (1ubuntu1)",
+  "firecracker": "Firecracker v1.7.0",
+  "gcc": "gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+  "image": "ubuntu24 20261129.29.1",
+  "kernel": "7.0.0-1020-azure",
+  "qemu": "QEMU emulator version 8.2.2 (Debian 1:8.2.2+ds-0ubuntu1.20)",
+  "qemu-aarch64": "QEMU emulator version 8.2.2 (Debian 1:8.2.2+ds-0ubuntu1.20)"
+ },
+ "verdicts": [
+  {
+   "app": "bincompat-c-hello",
+   "compiler": "gcc",
+   "reason": "",
+   "variant": "qemu.x86_64",
+   "verdict": "PASS"
+  },
+  {
+   "app": "bincompat-c-hello",
+   "compiler": "gcc",
+   "reason": "",
+   "variant": "fc.x86_64",
+   "verdict": "PASS"
+  },
+  {
+   "app": "bincompat-c-hello",
+   "compiler": "clang",
+   "reason": "",
+   "variant": "qemu.x86_64",
+   "verdict": "PASS"
+  },
+  {
+   "app": "bincompat-c-hello",
+   "compiler": "clang",
+   "reason": "",
+   "variant": "fc.x86_64",
+   "verdict": "PASS"
+  },
+  {
+   "app": "c-fs",
+   "compiler": "gcc",
+   "reason": "",
+   "variant": "qemu.x86_64",
+   "verdict": "PASS"
+  },
+  {
+   "app": "c-fs",
+   "compiler": "gcc",
+   "reason": "",
+   "variant": "qemu.arm64",
+   "verdict": "PASS"
+  },
+  {
+   "app": "c-fs",
+   "compiler": "gcc",
+   "reason": "",
+   "variant": "fc.x86_64",
+   "verdict": "PASS"
+  },
+  {
+   "app": "c-fs",
+   "compiler": "gcc",
+   "reason": "",
+   "variant": "fc.arm64",
+   "verdict": "PASS"
+  },
+  {
+   "app": "c-fs",
+   "compiler": "gcc",
+   "reason": "",
+   "variant": "xen.x86_64",
+   "verdict": "PASS"
+  },
+  {
+   "app": "c-fs",
+   "compiler": "gcc",
+   "reason": "",
+   "variant": "xen.arm64",
+   "verdict": "PASS"
+  },
+  {
+   "app": "c-fs",
+   "compiler": "clang",
+   "reason": "",
+   "variant": "qemu.x86_64",
+   "verdict": "PASS"
+  },
+  {
+   "app": "c-fs",
+   "compiler": "clang",
+   "reason": "",
+   "variant": "qemu.arm64",
+   "verdict": "PASS"
+  },
+  {
+   "app": "c-fs",
+   "compiler": "clang",
+   "reason": "",
+   "variant": "fc.x86_64",
+   "verdict": "PASS"
+  },
+  {
+   "app": "c-fs",
+   "compiler": "clang",
+   "reason": "",
+   "variant": "fc.arm64",
+   "verdict": "PASS"
+  },
+  {
+   "app": "c-fs",
+   "compiler": "clang",
+   "reason": "",
+   "variant": "xen.x86_64",
+   "verdict": "PASS"
+  },
+  {
+   "app": "c-fs",
+   "compiler": "clang",
+   "reason": "",
+   "variant": "xen.arm64",
+   "verdict": "PASS"
+  },
+  {
+   "app": "c-hello",
+   "compiler": "gcc",
+   "reason": "",
+   "variant": "qemu.x86_64",
+   "verdict": "PASS"
+  },
+  {
+   "app": "c-hello",
+   "compiler": "gcc",
+   "reason": "",
+   "variant": "qemu.arm64",
+   "verdict": "PASS"
+  },
+  {
+   "app": "c-hello",
+   "compiler": "gcc",
+   "reason": "",
+   "variant": "fc.x86_64",
+   "verdict": "PASS"
+  },
+  {
+   "app": "c-hello",
+   "compiler": "gcc",
+   "reason": "",
+   "variant": "fc.arm64",
+   "verdict": "PASS"
+  },
+  {
+   "app": "c-hello",
+   "compiler": "gcc",
+   "reason": "",
+   "variant": "xen.x86_64",
+   "verdict": "PASS"
+  },
+  {
+   "app": "c-hello",
+   "compiler": "gcc",
+   "reason": "",
+   "variant": "xen.arm64",
+   "verdict": "PASS"
+  },
+  {
+   "app": "c-hello",
+   "compiler": "clang",
+   "reason": "",
+   "variant": "qemu.x86_64",
+   "verdict": "PASS"
+  },
+  {
+   "app": "c-hello",
+   "compiler": "clang",
+   "reason": "",
+   "variant": "qemu.arm64",
+   "verdict": "PASS"
+  },
+  {
+   "app": "c-hello",
+   "compiler": "clang",
+   "reason": "",
+   "variant": "fc.x86_64",
+   "verdict": "PASS"
+  },
+  {
+   "app": "c-hello",
+   "compiler": "clang",
+   "reason": "",
+   "variant": "fc.arm64",
+   "verdict": "PASS"
+  },
+  {
+   "app": "c-hello",
+   "compiler": "clang",
+   "reason": "",
+   "variant": "xen.x86_64",
+   "verdict": "PASS"
+  },
+  {
+   "app": "c-hello",
+   "compiler": "clang",
+   "reason": "",
+   "variant": "xen.arm64",
+   "verdict": "PASS"
+  },
+  {
+   "app": "c-http",
+   "compiler": "gcc",
+   "reason": "",
+   "variant": "qemu.x86_64",
+   "verdict": "PASS"
+  },
+  {
+   "app": "c-http",
+   "compiler": "gcc",
+   "reason": "",
+   "variant": "qemu.arm64",
+   "verdict": "PASS"
+  },
+  {
+   "app": "c-http",
+   "compiler": "gcc",
+   "reason": "",
+   "variant": "fc.x86_64",
+   "verdict": "PASS"
+  },
+  {
+   "app": "c-http",
+   "compiler": "gcc",
+   "reason": "",
+   "variant": "fc.arm64",
+   "verdict": "PASS"
+  },
+  {
+   "app": "c-http",
+   "compiler": "gcc",
+   "reason": "",
+   "variant": "xen.x86_64",
+   "verdict": "PASS"
+  },
+  {
+   "app": "c-http",
+   "compiler": "gcc",
+   "reason": "",
+   "variant": "xen.arm64",
+   "verdict": "PASS"
+  },
+  {
+   "app": "c-http",
+   "compiler": "clang",
+   "reason": "",
+   "variant": "qemu.x86_64",
+   "verdict": "PASS"
+  },
+  {
+   "app": "c-http",
+   "compiler": "clang",
+   "reason": "",
+   "variant": "qemu.arm64",
+   "verdict": "PASS"
+  },
+  {
+   "app": "c-http",
+   "compiler": "clang",
+   "reason": "",
+   "variant": "fc.x86_64",
+   "verdict": "PASS"
+  },
+  {
+   "app": "c-http",
+   "compiler": "clang",
+   "reason": "",
+   "variant": "fc.arm64",
+   "verdict": "PASS"
+  },
+  {
+   "app": "c-http",
+   "compiler": "clang",
+   "reason": "",
+   "variant": "xen.x86_64",
+   "verdict": "PASS"
+  },
+  {
+   "app": "c-http",
+   "compiler": "clang",
+   "reason": "",
+   "variant": "xen.arm64",
+   "verdict": "PASS"
+  },
+  {
+   "app": "cpp-hello",
+   "compiler": "gcc",
+   "reason": "",
+   "variant": "qemu.x86_64",
+   "verdict": "PASS"
+  },
+  {
+   "app": "cpp-hello",
+   "compiler": "gcc",
+   "reason": "unikraft/plat/native/pal/arch/arm64/include/uk/plat/pal/arch/except.h:44:62: error: invalid conversion from \u2018int\u2019 to \u2018uk_plat_native_arm64_except_id\u2019 [-fpermissive]",
+   "variant": "qemu.arm64",
+   "verdict": "FAIL"
+  },
+  {
+   "app": "cpp-hello",
+   "compiler": "gcc",
+   "reason": "",
+   "variant": "fc.x86_64",
+   "verdict": "PASS"
+  },
+  {
+   "app": "cpp-hello",
+   "compiler": "gcc",
+   "reason": "unikraft/plat/native/pal/arch/arm64/include/uk/plat/pal/arch/except.h:44:62: error: invalid conversion from \u2018int\u2019 to \u2018uk_plat_native_arm64_except_id\u2019 [-fpermissive]",
+   "variant": "fc.arm64",
+   "verdict": "FAIL"
+  },
+  {
+   "app": "cpp-hello",
+   "compiler": "gcc",
+   "reason": "",
+   "variant": "xen.x86_64",
+   "verdict": "PASS"
+  },
+  {
+   "app": "cpp-hello",
+   "compiler": "gcc",
+   "reason": "unikraft/plat/xen/arch/arm64/include/uk/plat/xen/arch/except.h:57:62: error: invalid conversion from \u2018int\u2019 to \u2018uk_plat_native_arm64_except_id\u2019 [-fpermissive]",
+   "variant": "xen.arm64",
+   "verdict": "FAIL"
+  },
+  {
+   "app": "cpp-hello",
+   "compiler": "clang",
+   "reason": "",
+   "variant": "qemu.x86_64",
+   "verdict": "PASS"
+  },
+  {
+   "app": "cpp-hello",
+   "compiler": "clang",
+   "reason": "unikraft/plat/native/pal/arch/arm64/include/uk/plat/pal/arch/except.h:43:2: error: no matching function for call to 'uk_plat_native_arm64_except_err_ctx_set_eid'",
+   "variant": "qemu.arm64",
+   "verdict": "FAIL"
+  },
+  {
+   "app": "cpp-hello",
+   "compiler": "clang",
+   "reason": "",
+   "variant": "fc.x86_64",
+   "verdict": "PASS"
+  },
+  {
+   "app": "cpp-hello",
+   "compiler": "clang",
+   "reason": "unikraft/plat/native/pal/arch/arm64/include/uk/plat/pal/arch/except.h:43:2: error: no matching function for call to 'uk_plat_native_arm64_except_err_ctx_set_eid'",
+   "variant": "fc.arm64",
+   "verdict": "FAIL"
+  },
+  {
+   "app": "cpp-hello",
+   "compiler": "clang",
+   "reason": "",
+   "variant": "xen.x86_64",
+   "verdict": "PASS"
+  },
+  {
+   "app": "cpp-hello",
+   "compiler": "clang",
+   "reason": "unikraft/plat/xen/arch/arm64/include/uk/plat/xen/arch/except.h:56:2: error: no matching function for call to 'uk_plat_native_arm64_except_err_ctx_set_eid'",
+   "variant": "xen.arm64",
+   "verdict": "FAIL"
+  },
+  {
+   "app": "cpp-http",
+   "compiler": "gcc",
+   "reason": "",
+   "variant": "qemu.x86_64",
+   "verdict": "PASS"
+  },
+  {
+   "app": "cpp-http",
+   "compiler": "gcc",
+   "reason": "unikraft/plat/native/pal/arch/arm64/include/uk/plat/pal/arch/except.h:44:62: error: invalid conversion from \u2018int\u2019 to \u2018uk_plat_native_arm64_except_id\u2019 [-fpermissive]",
+   "variant": "qemu.arm64",
+   "verdict": "FAIL"
+  },
+  {
+   "app": "cpp-http",
+   "compiler": "gcc",
+   "reason": "",
+   "variant": "fc.x86_64",
+   "verdict": "PASS"
+  },
+  {
+   "app": "cpp-http",
+   "compiler": "gcc",
+   "reason": "unikraft/plat/native/pal/arch/arm64/include/uk/plat/pal/arch/except.h:44:62: error: invalid conversion from \u2018int\u2019 to \u2018uk_plat_native_arm64_except_id\u2019 [-fpermissive]",
+   "variant": "fc.arm64",
+   "verdict": "FAIL"
+  },
+  {
+   "app": "cpp-http",
+   "compiler": "gcc",
+   "reason": "",
+   "variant": "xen.x86_64",
+   "verdict": "PASS"
+  },
+  {
+   "app": "cpp-http",
+   "compiler": "gcc",
+   "reason": "unikraft/plat/xen/arch/arm64/include/uk/plat/xen/arch/except.h:57:62: error: invalid conversion from \u2018int\u2019 to \u2018uk_plat_native_arm64_except_id\u2019 [-fpermissive]",
+   "variant": "xen.arm64",
+   "verdict": "FAIL"
+  },
+  {
+   "app": "cpp-http",
+   "compiler": "clang",
+   "reason": "",
+   "variant": "qemu.x86_64",
+   "verdict": "PASS"
+  },
+  {
+   "app": "cpp-http",
+   "compiler": "clang",
+   "reason": "unikraft/plat/native/pal/arch/arm64/include/uk/plat/pal/arch/except.h:43:2: error: no matching function for call to 'uk_plat_native_arm64_except_err_ctx_set_eid'",
+   "variant": "qemu.arm64",
+   "verdict": "FAIL"
+  },
+  {
+   "app": "cpp-http",
+   "compiler": "clang",
+   "reason": "",
+   "variant": "fc.x86_64",
+   "verdict": "PASS"
+  },
+  {
+   "app": "cpp-http",
+   "compiler": "clang",
+   "reason": "unikraft/plat/native/pal/arch/arm64/include/uk/plat/pal/arch/except.h:43:2: error: no matching function for call to 'uk_plat_native_arm64_except_err_ctx_set_eid'",
+   "variant": "fc.arm64",
+   "verdict": "FAIL"
+  },
+  {
+   "app": "cpp-http",
+   "compiler": "clang",
+   "reason": "",
+   "variant": "xen.x86_64",
+   "verdict": "PASS"
+  },
+  {
+   "app": "cpp-http",
+   "compiler": "clang",
+   "reason": "unikraft/plat/xen/arch/arm64/include/uk/plat/xen/arch/except.h:56:2: error: no matching function for call to 'uk_plat_native_arm64_except_err_ctx_set_eid'",
+   "variant": "xen.arm64",
+   "verdict": "FAIL"
+  },
+  {
+   "app": "elfloader-basic",
+   "compiler": "gcc",
+   "reason": "",
+   "variant": "qemu.x86_64",
+   "verdict": "PASS"
+  },
+  {
+   "app": "elfloader-basic",
+   "compiler": "gcc",
+   "reason": "",
+   "variant": "fc.x86_64",
+   "verdict": "PASS"
+  },
+  {
+   "app": "elfloader-basic",
+   "compiler": "clang",
+   "reason": "",
+   "variant": "qemu.x86_64",
+   "verdict": "PASS"
+  },
+  {
+   "app": "elfloader-basic",
+   "compiler": "clang",
+   "reason": "",
+   "variant": "fc.x86_64",
+   "verdict": "PASS"
+  },
+  {
+   "app": "elfloader-net",
+   "compiler": "gcc",
+   "reason": "",
+   "variant": "qemu.x86_64",
+   "verdict": "PASS"
+  },
+  {
+   "app": "elfloader-net",
+   "compiler": "gcc",
+   "reason": "",
+   "variant": "fc.x86_64",
+   "verdict": "PASS"
+  },
+  {
+   "app": "elfloader-net",
+   "compiler": "clang",
+   "reason": "",
+   "variant": "qemu.x86_64",
+   "verdict": "PASS"
+  },
+  {
+   "app": "elfloader-net",
+   "compiler": "clang",
+   "reason": "",
+   "variant": "fc.x86_64",
+   "verdict": "PASS"
+  },
+  {
+   "app": "nginx",
+   "compiler": "gcc",
+   "reason": "",
+   "variant": "qemu.x86_64",
+   "verdict": "PASS"
+  },
+  {
+   "app": "nginx",
+   "compiler": "gcc",
+   "reason": "",
+   "variant": "qemu.arm64",
+   "verdict": "PASS"
+  },
+  {
+   "app": "nginx",
+   "compiler": "gcc",
+   "reason": "",
+   "variant": "fc.x86_64",
+   "verdict": "PASS"
+  },
+  {
+   "app": "nginx",
+   "compiler": "gcc",
+   "reason": "",
+   "variant": "fc.arm64",
+   "verdict": "PASS"
+  },
+  {
+   "app": "nginx",
+   "compiler": "gcc",
+   "reason": "",
+   "variant": "xen.x86_64",
+   "verdict": "PASS"
+  },
+  {
+   "app": "nginx",
+   "compiler": "gcc",
+   "reason": "",
+   "variant": "xen.arm64",
+   "verdict": "PASS"
+  },
+  {
+   "app": "nginx",
+   "compiler": "clang",
+   "reason": "",
+   "variant": "qemu.x86_64",
+   "verdict": "PASS"
+  },
+  {
+   "app": "nginx",
+   "compiler": "clang",
+   "reason": "unikraft/plat/native/arch/arm64/ectx.c:36:3: error: expected readable system register",
+   "variant": "qemu.arm64",
+   "verdict": "FAIL"
+  },
+  {
+   "app": "nginx",
+   "compiler": "clang",
+   "reason": "",
+   "variant": "fc.x86_64",
+   "verdict": "PASS"
+  },
+  {
+   "app": "nginx",
+   "compiler": "clang",
+   "reason": "unikraft/plat/native/arch/arm64/ectx.c:36:3: error: expected readable system register",
+   "variant": "fc.arm64",
+   "verdict": "FAIL"
+  },
+  {
+   "app": "nginx",
+   "compiler": "clang",
+   "reason": "",
+   "variant": "xen.x86_64",
+   "verdict": "PASS"
+  },
+  {
+   "app": "nginx",
+   "compiler": "clang",
+   "reason": "unikraft/plat/native/arch/arm64/ectx.c:36:3: error: expected readable system register",
+   "variant": "xen.arm64",
+   "verdict": "FAIL"
+  },
+  {
+   "app": "python3-hello",
+   "compiler": "gcc",
+   "reason": "",
+   "variant": "qemu.x86_64",
+   "verdict": "PASS"
+  },
+  {
+   "app": "python3-hello",
+   "compiler": "gcc",
+   "reason": "",
+   "variant": "qemu.arm64",
+   "verdict": "PASS"
+  },
+  {
+   "app": "python3-hello",
+   "compiler": "gcc",
+   "reason": "",
+   "variant": "fc.x86_64",
+   "verdict": "PASS"
+  },
+  {
+   "app": "python3-hello",
+   "compiler": "gcc",
+   "reason": "",
+   "variant": "fc.arm64",
+   "verdict": "PASS"
+  },
+  {
+   "app": "python3-hello",
+   "compiler": "gcc",
+   "reason": "",
+   "variant": "xen.x86_64",
+   "verdict": "PASS"
+  },
+  {
+   "app": "python3-hello",
+   "compiler": "gcc",
+   "reason": "",
+   "variant": "xen.arm64",
+   "verdict": "PASS"
+  },
+  {
+   "app": "python3-hello",
+   "compiler": "clang",
+   "reason": "",
+   "variant": "qemu.x86_64",
+   "verdict": "PASS"
+  },
+  {
+   "app": "python3-hello",
+   "compiler": "clang",
+   "reason": "unikraft/plat/native/arch/arm64/ectx.c:36:3: error: expected readable system register",
+   "variant": "qemu.arm64",
+   "verdict": "FAIL"
+  },
+  {
+   "app": "python3-hello",
+   "compiler": "clang",
+   "reason": "",
+   "variant": "fc.x86_64",
+   "verdict": "PASS"
+  },
+  {
+   "app": "python3-hello",
+   "compiler": "clang",
+   "reason": "unikraft/plat/native/arch/arm64/ectx.c:36:3: error: expected readable system register",
+   "variant": "fc.arm64",
+   "verdict": "FAIL"
+  },
+  {
+   "app": "python3-hello",
+   "compiler": "clang",
+   "reason": "",
+   "variant": "xen.x86_64",
+   "verdict": "PASS"
+  },
+  {
+   "app": "python3-hello",
+   "compiler": "clang",
+   "reason": "unikraft/plat/native/arch/arm64/ectx.c:43:4: error: instruction requires: fp-armv8",
+   "variant": "xen.arm64",
+   "verdict": "FAIL"
+  },
+  {
+   "app": "redis",
+   "compiler": "gcc",
+   "reason": "",
+   "variant": "qemu.x86_64",
+   "verdict": "PASS"
+  },
+  {
+   "app": "redis",
+   "compiler": "gcc",
+   "reason": "",
+   "variant": "qemu.arm64",
+   "verdict": "PASS"
+  },
+  {
+   "app": "redis",
+   "compiler": "gcc",
+   "reason": "",
+   "variant": "fc.x86_64",
+   "verdict": "PASS"
+  },
+  {
+   "app": "redis",
+   "compiler": "gcc",
+   "reason": "",
+   "variant": "fc.arm64",
+   "verdict": "PASS"
+  },
+  {
+   "app": "redis",
+   "compiler": "gcc",
+   "reason": "",
+   "variant": "xen.x86_64",
+   "verdict": "PASS"
+  },
+  {
+   "app": "redis",
+   "compiler": "gcc",
+   "reason": "",
+   "variant": "xen.arm64",
+   "verdict": "PASS"
+  },
+  {
+   "app": "redis",
+   "compiler": "clang",
+   "reason": "",
+   "variant": "qemu.x86_64",
+   "verdict": "PASS"
+  },
+  {
+   "app": "redis",
+   "compiler": "clang",
+   "reason": "unikraft/plat/native/arch/arm64/ectx.c:36:3: error: expected readable system register",
+   "variant": "qemu.arm64",
+   "verdict": "FAIL"
+  },
+  {
+   "app": "redis",
+   "compiler": "clang",
+   "reason": "",
+   "variant": "fc.x86_64",
+   "verdict": "PASS"
+  },
+  {
+   "app": "redis",
+   "compiler": "clang",
+   "reason": "unikraft/plat/native/arch/arm64/ectx.c:36:3: error: expected readable system register",
+   "variant": "fc.arm64",
+   "verdict": "FAIL"
+  },
+  {
+   "app": "redis",
+   "compiler": "clang",
+   "reason": "",
+   "variant": "xen.x86_64",
+   "verdict": "PASS"
+  },
+  {
+   "app": "redis",
+   "compiler": "clang",
+   "reason": "unikraft/plat/native/arch/arm64/ectx.c:38:4: error: instruction requires: fp-armv8In file included from",
+   "variant": "xen.arm64",
+   "verdict": "FAIL"
+  },
+  {
+   "app": "sqlite",
+   "compiler": "gcc",
+   "reason": "",
+   "variant": "qemu.x86_64",
+   "verdict": "PASS"
+  },
+  {
+   "app": "sqlite",
+   "compiler": "gcc",
+   "reason": "",
+   "variant": "qemu.arm64",
+   "verdict": "PASS"
+  },
+  {
+   "app": "sqlite",
+   "compiler": "gcc",
+   "reason": "",
+   "variant": "fc.x86_64",
+   "verdict": "PASS"
+  },
+  {
+   "app": "sqlite",
+   "compiler": "gcc",
+   "reason": "",
+   "variant": "fc.arm64",
+   "verdict": "PASS"
+  },
+  {
+   "app": "sqlite",
+   "compiler": "gcc",
+   "reason": "",
+   "variant": "xen.x86_64",
+   "verdict": "PASS"
+  },
+  {
+   "app": "sqlite",
+   "compiler": "gcc",
+   "reason": "",
+   "variant": "xen.arm64",
+   "verdict": "PASS"
+  },
+  {
+   "app": "sqlite",
+   "compiler": "clang",
+   "reason": "",
+   "variant": "qemu.x86_64",
+   "verdict": "PASS"
+  },
+  {
+   "app": "sqlite",
+   "compiler": "clang",
+   "reason": "unikraft/plat/native/arch/arm64/ectx.c:36:3: error: expected readable system register",
+   "variant": "qemu.arm64",
+   "verdict": "FAIL"
+  },
+  {
+   "app": "sqlite",
+   "compiler": "clang",
+   "reason": "",
+   "variant": "fc.x86_64",
+   "verdict": "PASS"
+  },
+  {
+   "app": "sqlite",
+   "compiler": "clang",
+   "reason": "unikraft/plat/native/arch/arm64/ectx.c:36:3: error: expected readable system register",
+   "variant": "fc.arm64",
+   "verdict": "FAIL"
+  },
+  {
+   "app": "sqlite",
+   "compiler": "clang",
+   "reason": "",
+   "variant": "xen.x86_64",
+   "verdict": "PASS"
+  },
+  {
+   "app": "sqlite",
+   "compiler": "clang",
+   "reason": "unikraft/plat/native/arch/arm64/ectx.c:36:3: error: expected readable system register",
+   "variant": "xen.arm64",
+   "verdict": "FAIL"
+  }
+ ]
+}
