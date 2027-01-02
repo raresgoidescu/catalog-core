@@ -3,29 +3,29 @@
   {
    "attempt": "first",
    "build": "PASS",
-   "build_s": 21.1,
-   "env_error": false,
-   "fetch_error": false,
-   "reason": "",
-   "run": "PASS",
-   "run_s": 3.2,
-   "source": "",
-   "total_s": 24.3,
-   "variant": "qemu.x86_64"
-  },
-  {
-   "attempt": "first",
-   "build": "PASS",
-   "build_s": 19.4,
+   "build_s": 30.9,
    "env_error": false,
    "fetch_error": false,
    "reason": "",
    "run": "PASS",
    "run_s": 3.1,
    "source": "",
-   "total_s": 22.6,
+   "total_s": 34.1,
+   "variant": "qemu.x86_64"
+  },
+  {
+   "attempt": "first",
+   "build": "PASS",
+   "build_s": 25.0,
+   "env_error": false,
+   "fetch_error": false,
+   "reason": "",
+   "run": "PASS",
+   "run_s": 3.1,
+   "source": "",
+   "total_s": 28.2,
    "variant": "fc.x86_64"
   }
  ],
- "run_url": "https://github.com/raresgoidescu/catalog-core/actions/runs/53109442562"
+ "run_url": "https://github.com/raresgoidescu/catalog-core/actions/runs/53266561828"
 }
